@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+        <div class="container">
+            <!-- Brand -->
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="images/logo-symbol.png" alt="Brand" height="30"> Brand
+            </a>
+
+            <!-- Toggler -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Collapsible content -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <!-- Search Bar -->
+                <form class="d-flex mx-auto search-bar">
+                    <input class="form-control" type="search" placeholder="Search" aria-label="Search">
+                    <select class="form-select" style="max-width: 150px;">
+                        <li href="product-detail.html">All category</li>
+                        <option>Electronics</option>
+                        <option>Clothes</option>
+                    </select>
+                    <button class="btn btn-primary">Search</button>
+                </form>
+
+                <!-- Right Icons -->
+                <div class="d-flex gap-3 flex-wrap">
+                    <a href="#" class="text-dark"><i class="bi bi-person"></i> Profile</a>
+                    <a href="#" class="text-dark"><i class="bi bi-chat"></i> Message</a>
+                    <a href="#" class="text-dark"><i class="bi bi-heart"></i> Orders</a>
+                    <a href="#" class="text-dark"><i class="bi bi-cart"></i> My Cart</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="container py-5">
+        <h4 class="mb-4">My cart (3)</h4>
+        <div class="row g-4">
+            <!-- Cart Items -->
+            <div class="col-lg-8">
+                <div class="bg-white p-3 rounded shadow-sm mb-3">
+                    <div class="d-flex align-items-center mb-3 border-bottom pb-3">
+                        <img src="images/camera.png" class="me-3" style="width:60px;">
+                        <div class="flex-grow-1">
+                            <h6 class="mb-1">T-shirts with multiple colors, for men and lady</h6>
+                            <small class="text-muted">Size: medium, Color: blue, Material: Plastic</small><br>
+                            <small class="text-muted">Seller: Artel Market</small>
+                        </div>
+                        <div class="text-end">
+                            <p class="fw-bold mb-1">$78.99</p>
+                            <select class="form-select form-select-sm">
+                                <option>Qty: 1</option>
+                                <option>Qty: 2</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-3 border-bottom pb-3">
+                        <img src="images/gopro.png" class="me-3" style="width:60px;">
+                        <div class="flex-grow-1">
+                            <h6 class="mb-1">T-shirts with multiple colors, for men and lady</h6>
+                            <small class="text-muted">Size: medium, Color: blue, Material: Plastic</small><br>
+                            <small class="text-muted">Seller: Artel Market</small>
+                        </div>
+                        <div class="text-end">
+                            <p class="fw-bold mb-1">$78.99</p>
+                            <select class="form-select form-select-sm">
+                                <option>Qty: 1</option>
+                                <option>Qty: 2</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-3 border-bottom pb-3">
+                        <img src="images/smartwatch.png" class="me-3" style="width:60px;">
+                        <div class="flex-grow-1">
+                            <h6 class="mb-1">T-shirts with multiple colors, for men and lady</h6>
+                            <small class="text-muted">Size: medium, Color: blue, Material: Plastic</small><br>
+                            <small class="text-muted">Seller: Artel Market</small>
+                        </div>
+                        <div class="text-end">
+                            <p class="fw-bold mb-1">$78.99</p>
+                            <select class="form-select form-select-sm">
+                                <option>Qty: 1</option>
+                                <option>Qty: 2</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-outline-danger btn-sm">Remove</button>
+                        <button class="btn btn-outline-secondary btn-sm">Save for later</button>
+                    </div>
+                </div>
+
+                <!-- Repeat for more items -->
+                <button class="btn btn-outline-secondary mt-3"><i class="bi bi-arrow-left"></i> Back to shop</button>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="col-lg-4">
+                <div class="bg-white p-3 rounded shadow-sm">
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Add coupon">
+                        <button class="btn btn-primary w-100 mt-2">Apply</button>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Subtotal:</span>
+                        <span>$1403.97</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2 text-success">
+                        <span>Discount:</span>
+                        <span>- $60.00</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2 text-danger">
+                        <span>Tax:</span>
+                        <span>+ $14.00</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between fw-bold">
+                        <span>Total:</span>
+                        <span>$1357.97</span>
+                    </div>
+                    <button class="btn btn-success w-100 mt-3">Checkout</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Saved for later -->
+        <div class="mt-5">
+            <h5>Saved for later</h5>
+            <div class="row g-3">
+                <div class="col-6 col-md-3">
+                    <div class="card">
+                        <img src="images/laptop.png" class="card-img-top">
+                        <div class="card-body text-center">
+                            <p class="mb-1">$99.50</p>
+                            <button class="btn btn-outline-primary btn-sm">Move to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="card">
+                        <img src="images/gopro.png" class="card-img-top">
+                        <div class="card-body text-center">
+                            <p class="mb-1">$99.50</p>
+                            <button class="btn btn-outline-primary btn-sm">Move to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="card">
+                        <img src="images/camera.png" class="card-img-top">
+                        <div class="card-body text-center">
+                            <p class="mb-1">$99.50</p>
+                            <button class="btn btn-outline-primary btn-sm">Move to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="card">
+                        <img src="images/gopro.png" class="card-img-top">
+                        <div class="card-body text-center">
+                            <p class="mb-1">$99.50</p>
+                            <button class="btn btn-outline-primary btn-sm">Move to cart</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Repeat for more saved items -->
+            </div>
+        </div>
+    </div>
+    <div class="container my-5">
+        <h5 class="mb-4">Saved for later</h5>
+        <div class="row g-4 mb-5">
+            <div class="col-6 col-md-2 d-flex">
+                <div class="card w-100 border-0 shadow-sm">
+                    <img src="images/camera.png" class="card-img-top" alt="Product Image">
+                    <div class="card-body">
+                        <p class="card-text mb-1">Xiaomi Redmi 8 Original</p>
+                        <p class="card-text text-muted">$32.00-$40.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2 d-flex">
+                <div class="card w-100 border-0 shadow-sm">
+                    <img src="images//gopro.png" class="card-img-top" alt="Product Image">
+                    <div class="card-body">
+                        <p class="card-text mb-1">Xiaomi Redmi 8 Original</p>
+                        <p class="card-text text-muted">$32.00-$40.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2 d-flex">
+                <div class="card w-100 border-0 shadow-sm">
+                    <img src="images/camera.png" class="card-img-top" alt="Product Image">
+                    <div class="card-body">
+                        <p class="card-text mb-1">Xiaomi Redmi 8 Original</p>
+                        <p class="card-text text-muted">$32.00-$40.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2 d-flex">
+                <div class="card w-100 border-0 shadow-sm">
+                    <img src="images/smartwatch.png" class="card-img-top" alt="Product Image">
+                    <div class="card-body">
+                        <p class="card-text mb-1">Xiaomi Redmi 8 Original</p>
+                        <p class="card-text text-muted">$32.00-$40.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2 d-flex">
+                <div class="card w-100 border-0 shadow-sm">
+                    <img src="images/camera.png" class="card-img-top" alt="Product Image">
+                    <div class="card-body">
+                        <p class="card-text mb-1">Xiaomi Redmi 8 Original</p>
+                        <p class="card-text text-muted">$32.00-$40.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-2 d-flex">
+                <div class="card w-100 border-0 shadow-sm">
+                    <img src="images/laptop.png" class="card-img-top" alt="Product Image">
+                    <div class="card-body">
+                        <p class="card-text mb-1">Xiaomi Redmi 8 Original</p>
+                        <p class="card-text text-muted">$32.00-$40.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="p-4 p-md-5 text-white rounded-3 mb-5"
+            style="background: linear-gradient(to right, #2c7bfb, #0056b3);">
+            <div
+                class="d-flex justify-content-between align-items-center flex-column flex-md-row text-center text-md-start">
+                <div>
+                    <h4 class="fw-bold">Super discount on more than 100 USD</h4>
+                    <p class="lead">Have you ever finally just write dummy info</p>
+                </div>
+                <button class="btn btn-warning btn-lg fw-bold mt-3 mt-md-0"
+                    style="background-color: #ff9900; border-color: #ff9900;">Shop now</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-light pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <a class="navbar-brand fw-bold" href="#">
+                        <img src="images/logo-symbol.png" alt="Brand" height="30"> Brand
+                    </a>
+                    <p class="text-muted">Best information about the company gies here but now lorem ipsum is</p>
+                    <div class="d-flex">
+                        <a href="#" class="text-secondary me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-secondary me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-secondary me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-secondary"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="fw-bold">About</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-muted">About Us</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Find store</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Categories</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Blogs</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="fw-bold">Partnership</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-muted">About Us</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Find store</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Categories</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Blogs</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2 mb-4">
+                    <h6 class="fw-bold">Information</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-muted">Help Center</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Money Refund</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Shipping</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Contact us</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-1 mb-4">
+                    <h6 class="fw-bold">For users</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-decoration-none text-muted">Login</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Register</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Settings</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">My Orders</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold">Get app</h6>
+                    <a href="#" class="d-block mb-2">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Available_on_the_App_Store_%28black%29.png"
+                            alt="Download on the App Store" class="img-fluid">
+                    </a>
+                    <!-- <a href="#" class="d-block">
+                        <img src="https://via.placeholder.com/150x50" alt="Get it on Google Play" class="img-fluid">
+                    </a> -->
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

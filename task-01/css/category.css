@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h6 {
+  font-size: 0.95rem;
+}
+
+.product-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .col-lg-3 {
+    order: 2;
+  }
+  .col-lg-9 {
+    order: 1;
+  }
+}
